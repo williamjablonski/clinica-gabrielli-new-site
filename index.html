@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fa">
+  <meta name="description" content="Medicina, nutrição esportiva e preparação física conectadas no Método Gabrielli, em Porto Alegre.">
+  <title>Clínica Gabrielli | Corpo e saúde em movimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f4f7fa;
+      --white: #ffffff;
+      --ink: #142b46;
+      --muted: #536a80;
+      --green: #174b82;
+      --lime: #73c5df;
+      --orange: #3985bd;
+      --line: #d6e0e9;
+      --pale-blue: #e5eff6;
+      --deep-blue: #0c2d50;
+      --serif: "Instrument Serif", Georgia, serif;
+      --sans: "DM Sans", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    .announcement { display: flex; justify-content: center; gap: 8px; padding: 10px 16px; background: var(--lime); color: var(--ink); font-size: 12px; font-weight: 700; text-align: center; }
+    .announcement a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    .site-header { position: sticky; top: 0; z-index: 10; background: var(--white); border-bottom: 1px solid rgba(20, 43, 70, .1); }
+    .nav-wrap { width: min(1320px, calc(100% - 48px)); min-height: 78px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: 0 0 auto; }
+    .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 1.5px solid var(--green); border-radius: 50%; color: var(--green); font-family: var(--serif); font-size: 22px; line-height: 1; }
+    .brand-name { font-size: 15px; font-weight: 700; letter-spacing: 0; line-height: 1.05; }
+    .brand-name small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: 0; text-transform: uppercase; }
+    .main-nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 36px); }
+    .main-nav a { text-decoration: none; font-size: 13px; font-weight: 600; }
+    .main-nav a:hover, .footer-links a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 4px; }
+    .nav-cta, .button { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; padding: 0 20px; border: 1px solid var(--green); background: var(--green); color: white; text-decoration: none; font-size: 12px; font-weight: 700; transition: background .2s, color .2s, transform .2s; }
+    .nav-cta:hover, .button:hover { background: var(--lime); color: var(--ink); transform: translateY(-2px); }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; color: var(--ink); font-size: 22px; cursor: pointer; }
+
+    .hero { min-height: min(700px, calc(100svh - 112px)); position: relative; display: flex; align-items: center; overflow: hidden; color: white; background: #254b70 url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=2200&q=85") center 42% / cover no-repeat; }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12, 35, 62, .82), rgba(12, 35, 62, .48) 48%, rgba(12, 35, 62, .08)); }
+    .hero-inner { position: relative; width: min(1320px, calc(100% - 48px)); margin: auto; padding: 88px 0 104px; animation: arrive .8s ease-out both; }
+    .eyebrow { margin: 0 0 18px; color: var(--lime); font-size: 11px; font-weight: 700; letter-spacing: 0; text-transform: uppercase; }
+    .hero h1 { max-width: 780px; margin: 0; font-family: var(--serif); font-size: clamp(54px, 7vw, 94px); font-weight: 400; line-height: .96; letter-spacing: 0; }
+    .hero h1 em { color: var(--lime); font-weight: 400; }
+    .hero-copy { max-width: 470px; margin: 24px 0 30px; color: rgba(255,255,255,.9); font-size: 16px; line-height: 1.65; }
+    .hero-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .button-light { border-color: var(--lime); background: var(--lime); color: var(--ink); }
+    .text-link { font-size: 12px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+    .hero-note { position: absolute; right: 24px; bottom: 28px; color: rgba(255,255,255,.85); font-size: 10px; }
+
+    .ticker { overflow: hidden; background: var(--green); color: white; }
+    .ticker-line { width: max-content; display: flex; gap: 38px; padding: 15px 24px; font-size: 11px; font-weight: 700; text-transform: uppercase; animation: drift 32s linear infinite; }
+    .ticker-line span::after { content: "✳"; margin-left: 38px; color: var(--lime); }
+    .section { padding: clamp(72px, 9vw, 124px) 24px; }
+    .section-inner { width: min(1240px, 100%); margin: auto; }
+    .section-kicker { margin: 0 0 13px; color: var(--green); font-size: 11px; font-weight: 700; text-transform: uppercase; }
+    .section-heading { max-width: 780px; margin: 0; font-family: var(--serif); font-size: clamp(40px, 5vw, 64px); font-weight: 400; line-height: 1.02; letter-spacing: 0; }
+    .section-intro { max-width: 600px; margin: 18px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+    .method-head { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 44px; }
+    .method-head .section-intro { max-width: 360px; margin: 0 0 4px; }
+    .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .method-item { min-height: 280px; padding: 28px 30px 34px 0; }
+    .method-item + .method-item { padding-left: 30px; border-left: 1px solid var(--line); }
+    .method-number { color: var(--orange); font-family: var(--serif); font-size: 22px; }
+    .method-item h3 { margin: 30px 0 12px; font-size: 18px; }
+    .method-item p { max-width: 330px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .method-item a { display: inline-block; margin-top: 22px; color: var(--green); font-size: 11px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+    .feature { display: grid; grid-template-columns: 1.06fr .94fr; min-height: 570px; background: var(--pale-blue); }
+    .feature-photo { min-height: 480px; background: #a8c3d6 url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
+    .feature-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(44px, 7vw, 96px); }
+    .feature-copy .section-heading { max-width: 510px; font-size: clamp(42px, 5vw, 66px); }
+    .feature-copy > p:not(.section-kicker) { max-width: 430px; margin: 20px 0 28px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+    .feature-list { display: grid; gap: 12px; margin: 0 0 30px; padding: 0; list-style: none; }
+    .feature-list li { display: flex; align-items: center; gap: 11px; font-size: 12px; font-weight: 600; }
+    .feature-list li::before { content: "+"; width: 22px; height: 22px; display: grid; place-items: center; border: 1px solid var(--green); border-radius: 50%; color: var(--green); }
+
+    .nutrition { background: var(--pale-blue); }
+    .nutrition-head { display: flex; align-items: end; justify-content: space-between; gap: 36px; margin-bottom: 42px; }
+    .nutrition-head .section-intro { max-width: 430px; margin: 0 0 4px; }
+    .nutrition-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #c8d8e5; border-bottom: 1px solid #c8d8e5; }
+    .nutrition-card { min-height: 270px; padding: 24px 22px 26px 0; }
+    .nutrition-card + .nutrition-card { padding-left: 22px; border-left: 1px solid #c8d8e5; }
+    .nutrition-card span { color: var(--orange); font-family: var(--serif); font-size: 21px; }
+    .nutrition-card h3 { margin: 27px 0 12px; font-size: 16px; }
+    .nutrition-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+    .nutrition-callout { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 30px; margin-top: 28px; padding: 22px 24px; background: var(--white); }
+    .nutrition-callout p { max-width: 760px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .nutrition-sources { margin-top: 20px; color: var(--muted); font-size: 10px; line-height: 1.8; }
+    .nutrition-sources a { color: var(--green); text-underline-offset: 3px; }
+
+    .social { background: var(--white); }
+    .social-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 38px; }
+    .social-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .social-card { min-height: 264px; position: relative; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 24px; color: white; text-decoration: none; background: var(--green); }
+    .social-card::before { content: ""; position: absolute; inset: 0; opacity: .8; background: linear-gradient(160deg, transparent 10%, rgba(12,35,62,.82)); transition: opacity .25s; }
+    .social-card:hover::before { opacity: .55; }
+    .social-card:nth-child(1) { background-image: url("gabrielli-metodo-instagram.png"); background-position: left 10%; background-size: 230% auto; }
+    .social-card:nth-child(2) { background-image: url("gabrielli-treino-nutricao-instagram.png"); background-position: right 8%; background-size: 300% auto; }
+    .social-card:nth-child(3) { background: var(--lime); color: var(--ink); }
+    .social-card:nth-child(3)::before { display: none; }
+    .social-card:nth-child(3) .social-tag { background: var(--green); color: white; }
+    .social-card > * { position: relative; }
+    .social-tag { align-self: flex-start; padding: 7px 10px; background: var(--lime); color: var(--ink); font-size: 9px; font-weight: 700; text-transform: uppercase; }
+    .social-card h3 { max-width: 280px; margin: 0 0 12px; font-family: var(--serif); font-size: 30px; font-weight: 400; line-height: 1; }
+    .social-card p { margin: 0; font-size: 11px; }
+    .social-card p::after { content: " ↗"; }
+    .social-note { margin: 14px 0 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+
+    .reviews { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: center; background: #dcecf5; }
+    .reviews .section-kicker { color: var(--green); }
+    .reviews .section-heading { max-width: 540px; }
+    .reviews-copy { max-width: 530px; margin: 20px 0 25px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+    .review-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .review-links .button { border-color: var(--ink); background: var(--ink); }
+    .review-links .button:hover { border-color: var(--white); background: var(--white); }
+    .review-note { margin: 16px 0 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+    .review-art { min-height: 300px; position: relative; display: grid; place-items: center; overflow: hidden; background: var(--green) url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85") center / cover; }
+    .review-art::before { content: ""; position: absolute; inset: 0; background: rgba(12, 35, 62, .42); }
+    .review-art span { position: relative; max-width: 340px; padding: 28px; color: white; font-family: var(--serif); font-size: 40px; line-height: 1.02; text-align: center; }
+
+    .faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
+    .faq-list { border-top: 1px solid var(--line); }
+    details { border-bottom: 1px solid var(--line); }
+    summary { position: relative; padding: 21px 34px 21px 0; font-size: 14px; font-weight: 700; cursor: pointer; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 2px; top: 16px; color: var(--green); font-size: 22px; font-weight: 400; }
+    details[open] summary::after { content: "−"; }
+    details p { max-width: 640px; margin: -4px 0 22px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+    .contact { padding: 0; background: var(--green); color: white; }
+    .contact-inner { width: min(1240px, calc(100% - 48px)); margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 76px 0; }
+    .contact .section-kicker { color: var(--lime); }
+    .contact .section-heading { max-width: 570px; }
+    .contact-copy { max-width: 530px; margin: 18px 0 0; color: rgba(255,255,255,.78); font-size: 14px; line-height: 1.7; }
+    .contact-details { display: grid; align-content: center; gap: 18px; }
+    .contact-row { padding-bottom: 17px; border-bottom: 1px solid rgba(255,255,255,.25); }
+    .contact-row small { display: block; margin-bottom: 6px; color: var(--lime); font-size: 10px; font-weight: 700; text-transform: uppercase; }
+    .contact-row a, .contact-row span { color: white; font-size: 15px; text-decoration: none; }
+    .contact-row a:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .footer { padding: 24px; background: var(--deep-blue); color: rgba(255,255,255,.78); }
+    .footer-inner { width: min(1240px, 100%); margin: auto; display: flex; justify-content: space-between; gap: 24px; align-items: center; }
+    .footer .brand-name { color: white; }
+    .footer .brand-name small { color: rgba(255,255,255,.6); }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-links a { font-size: 11px; text-decoration: none; }
+    .copyright { font-size: 10px; }
+
+    @keyframes arrive { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes drift { to { transform: translateX(-50%); } }
+    @media (max-width: 900px) {
+      .nav-wrap { width: min(100% - 32px, 1320px); min-height: 70px; }
+      .main-nav { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 10px 24px 20px; background: var(--white); border-bottom: 1px solid var(--line); }
+      .main-nav.is-open { display: flex; }
+      .main-nav a { padding: 14px 0; border-bottom: 1px solid var(--line); }
+      .menu-toggle { display: block; margin-left: auto; }
+      .nav-cta { min-height: 42px; padding: 0 14px; }
+      .method-head, .social-head { align-items: flex-start; flex-direction: column; }
+      .method-grid { grid-template-columns: 1fr; }
+      .method-item, .method-item + .method-item { min-height: 0; padding: 26px 0; border-left: 0; }
+      .method-item + .method-item { border-top: 1px solid var(--line); }
+      .method-item h3 { margin-top: 18px; }
+      .feature { grid-template-columns: 1fr 1fr; }
+      .feature-copy { padding: 44px 32px; }
+      .nutrition-head { align-items: flex-start; flex-direction: column; }
+      .nutrition-grid { grid-template-columns: repeat(2, 1fr); }
+      .nutrition-card:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #c8d8e5; }
+      .nutrition-card:nth-child(4) { border-top: 1px solid #c8d8e5; }
+      .nutrition-card:nth-child(5) { padding-left: 0; border-left: 0; border-top: 1px solid #c8d8e5; }
+      .nutrition-card:nth-child(6) { border-top: 1px solid #c8d8e5; }
+      .social-grid { gap: 10px; }
+      .social-card { min-height: 230px; padding: 18px; }
+      .reviews { gap: 30px; }
+      .faq { gap: 38px; }
+    }
+    @media (max-width: 640px) {
+      .announcement { font-size: 10px; }
+      .nav-wrap { gap: 10px; }
+      .brand-name { font-size: 13px; }
+      .nav-cta { min-height: 40px; font-size: 10px; }
+      .hero { min-height: 660px; min-height: min(760px, calc(100svh - 100px)); background-position: 58% center; }
+      .hero::before { background: linear-gradient(90deg, rgba(12, 35, 62, .82), rgba(12, 35, 62, .46)), linear-gradient(0deg, rgba(12, 35, 62, .38), transparent 70%); }
+      .hero-inner { width: calc(100% - 40px); padding: 76px 0 100px; }
+      .hero h1 { max-width: 540px; font-size: clamp(54px, 15vw, 76px); }
+      .hero-copy { max-width: 400px; font-size: 14px; }
+      .hero-note { right: 20px; bottom: 18px; font-size: 9px; }
+      .section { padding: 72px 20px; }
+      .section-heading { font-size: 46px; }
+      .method-head { gap: 20px; margin-bottom: 26px; }
+      .method-head .section-intro { margin: 0; }
+      .feature { grid-template-columns: 1fr; }
+      .feature-photo { min-height: 340px; }
+      .feature-copy { padding: 54px 24px 62px; }
+      .feature-copy .section-heading { font-size: 48px; }
+      .nutrition-grid { grid-template-columns: 1fr; }
+      .nutrition-card, .nutrition-card + .nutrition-card, .nutrition-card:nth-child(3) { min-height: 0; padding: 24px 0; border-left: 0; }
+      .nutrition-card + .nutrition-card { border-top: 1px solid #c8d8e5; }
+      .nutrition-card h3 { margin-top: 15px; }
+      .nutrition-callout { grid-template-columns: 1fr; gap: 18px; padding: 22px; }
+      .social-grid { grid-template-columns: 1fr; }
+      .social-card { min-height: 260px; }
+      .reviews { grid-template-columns: 1fr; gap: 30px; }
+      .review-art { min-height: 260px; }
+      .faq { grid-template-columns: 1fr; gap: 28px; }
+      .contact-inner { width: calc(100% - 40px); grid-template-columns: 1fr; gap: 32px; padding: 66px 0; }
+      .contact .section-heading { font-size: 48px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .footer-links { gap: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">Seu próximo passo começa com um plano feito para você. <a href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20consulta">Agende uma conversa</a></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Clínica Gabrielli, início">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span class="brand-name">CLÍNICA GABRIELLI<small>corpo e saúde</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#metodo">Método</a>
+        <a href="#especialidades">Especialidades</a>
+        <a href="#nutricao">Nutrição</a>
+        <a href="#redes">Nas redes</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20consulta">Agendar consulta</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow">Clínica Gabrielli · Porto Alegre</p>
+        <h1 id="hero-title">Corpo em movimento.<br><em>Saúde por inteiro.</em></h1>
+        <p class="hero-copy">Medicina, nutrição esportiva e preparação física trabalhando juntas para acompanhar seus objetivos, respeitando a sua rotina e o seu momento.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20quero%20conhecer%20o%20M%C3%A9todo%20Gabrielli">Conheça o método</a>
+          <a class="text-link" href="#especialidades">Explore as especialidades ↓</a>
+        </div>
+      </div>
+      <span class="hero-note">Imagem ilustrativa</span>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div class="ticker-line"><span>Medicina metabólica</span><span>Nutrição esportiva</span><span>Preparação física</span><span>Um plano integrado</span><span>Medicina metabólica</span><span>Nutrição esportiva</span><span>Preparação física</span><span>Um plano integrado</span></div></div>
+
+    <section class="section" id="metodo">
+      <div class="section-inner">
+        <div class="method-head">
+          <div>
+            <p class="section-kicker">Método Gabrielli</p>
+            <h2 class="section-heading">Três esferas.<br>Um cuidado conectado.</h2>
+          </div>
+          <p class="section-intro">Uma abordagem multidisciplinar que integra corpo, saúde e rotina. As estratégias são alinhadas entre profissionais e adaptadas às necessidades de cada pessoa.</p>
+        </div>
+        <div class="method-grid" id="especialidades">
+          <article class="method-item">
+            <span class="method-number">01 / Medicina</span>
+            <h3>Saúde metabólica</h3>
+            <p>Acompanhamento médico e avaliação de saúde para orientar decisões individuais, com atenção ao sono, metabolismo e bem-estar.</p>
+            <a href="https://clinicagabrielli.com.br/" target="_blank" rel="noreferrer">Conheça a clínica ↗</a>
+          </article>
+          <article class="method-item">
+            <span class="method-number">02 / Nutrição</span>
+            <h3>Nutrição esportiva</h3>
+            <p>Estratégias alimentares e de suplementação consideradas junto ao treino, aos objetivos e às preferências de cada pessoa.</p>
+            <a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Acompanhe no Instagram ↗</a>
+          </article>
+          <article class="method-item">
+            <span class="method-number">03 / Movimento</span>
+            <h3>Preparação física</h3>
+            <p>Avaliação e planejamento de treino de acordo com o estágio físico, o objetivo e o tempo disponível para treinar.</p>
+            <a href="https://clinicagabrielli.com.br/metodologia/" target="_blank" rel="noreferrer">Veja como funciona ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="feature-photo" role="img" aria-label="Pessoa treinando em uma academia, imagem ilustrativa"></div>
+      <div class="feature-copy">
+        <p class="section-kicker">Cuidado que considera o todo</p>
+        <h2 class="section-heading" id="feature-title">Seu objetivo merece mais de uma perspectiva.</h2>
+        <p>O Método Gabrielli conecta diferentes áreas para construir um acompanhamento coerente. O ponto de partida é uma avaliação; os próximos passos são definidos com você e pela equipe.</p>
+        <ul class="feature-list">
+          <li>Avaliação individual</li>
+          <li>Estratégias alinhadas entre áreas</li>
+          <li>Acompanhamento orientado por profissionais</li>
+        </ul>
+        <a class="button" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20acompanhamento">Converse com a equipe</a>
+      </div>
+    </section>
+
+    <section class="section nutrition" id="nutricao">
+      <div class="section-inner">
+        <div class="nutrition-head">
+          <div>
+            <p class="section-kicker">Nutrição esportiva · conteúdo técnico</p>
+            <h2 class="section-heading">A estratégia também faz parte do treino.</h2>
+          </div>
+          <p class="section-intro">As publicações de Laís Gabrielli destacam treino e alimentação integrados, refeições pré e pós-treino e revisões ao longo do acompanhamento. Estes princípios ajudam a entender por que a estratégia depende da pessoa e da sessão.</p>
+        </div>
+        <div class="nutrition-grid">
+          <article class="nutrition-card">
+            <span>01 / Demanda</span>
+            <h3>Energia e carga de treino</h3>
+            <p>A ingestão precisa acompanhar a demanda do exercício e a recuperação. Restrições prolongadas ou incompatíveis com a carga podem comprometer saúde, adaptação e desempenho; o balanço energético não se avalia por um único dia.</p>
+          </article>
+          <article class="nutrition-card">
+            <span>02 / Combustível</span>
+            <h3>Carboidratos com propósito</h3>
+            <p>Carboidratos contribuem para sustentar exercícios de maior intensidade e repor glicogênio. Quantidade, tipo e horário variam conforme duração, intensidade, tolerância gastrointestinal e intervalo até a próxima sessão.</p>
+          </article>
+          <article class="nutrition-card">
+            <span>03 / Recuperação</span>
+            <h3>Proteína ao longo do dia</h3>
+            <p>Proteína fornece aminoácidos para síntese e reparo muscular. Para adultos saudáveis que treinam, a ISSN apresenta 1,4–2,0 g/kg/dia como faixa de referência; o total e a distribuição variam conforme objetivo, treino, ingestão energética e saúde. Não é uma prescrição individual.</p>
+          </article>
+          <article class="nutrition-card">
+            <span>04 / Timing</span>
+            <h3>Pré e pós-treino</h3>
+            <p>Uma refeição prévia com carboidratos pode ajudar a sustentar sessões exigentes; depois, combinar fontes de proteína e carboidrato favorece a recuperação. Horário, porção e composição dependem do intervalo desde a última refeição, da sessão e da tolerância individual.</p>
+          </article>
+          <article class="nutrition-card">
+            <span>05 / Hidratação</span>
+            <h3>Reposição individual</h3>
+            <p>Suor e perdas de líquido variam com clima, modalidade e pessoa. Duração, acesso a líquidos e tolerância orientam o plano. Em algumas situações, medidas antes e depois do exercício ajudam a estimar perdas; beber em excesso também traz riscos.</p>
+          </article>
+          <article class="nutrition-card">
+            <span>06 / Suplementação</span>
+            <h3>Indicação antes do produto</h3>
+            <p>Suplementos não substituem alimentação nem são necessários para todo mundo. A decisão considera evidência para o objetivo, dose, segurança, interações e qualidade do produto; exames são solicitados quando a avaliação clínica indicar.</p>
+          </article>
+        </div>
+        <div class="nutrition-callout">
+          <p><strong>Como isso vira plano?</strong> As publicações da clínica descrevem consultas, avaliação e ajustes de treino e alimentação nos retornos. Necessidade de exames, suplementos, frequência e formato do acompanhamento são definidos com a equipe para cada caso.</p>
+          <a class="button" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20nutri%C3%A7%C3%A3o%20esportiva">Falar com a equipe</a>
+        </div>
+        <p class="nutrition-sources">Referências: <a href="https://pubmed.ncbi.nlm.nih.gov/26891166/" target="_blank" rel="noreferrer">ACSM et al., Nutrition and Athletic Performance (2016)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noreferrer">ISSN, Protein and Exercise (2017)</a>. Conteúdo educativo; condutas dependem de avaliação profissional.</p>
+      </div>
+    </section>
+
+    <section class="section social" id="redes">
+      <div class="section-inner">
+        <div class="social-head">
+          <div>
+            <p class="section-kicker">Da clínica para o seu dia a dia</p>
+            <h2 class="section-heading">Ideias, movimento<br>e vida real.</h2>
+          </div>
+          <a class="text-link" href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram @laisgabrielli_vida_saudavel ↗</a>
+        </div>
+        <div class="social-grid">
+          <a class="social-card" href="https://www.instagram.com/p/C-FrzcJMhhb/" target="_blank" rel="noreferrer">
+            <span class="social-tag">Método Gabrielli · Instagram</span>
+            <div><h3>Nutrição, medicina e treinamento no mesmo método.</h3><p>Abrir publicação original</p></div>
+          </a>
+          <a class="social-card" href="https://www.instagram.com/p/DfrxfhSqAVM/" target="_blank" rel="noreferrer">
+            <span class="social-tag">Treino + nutrição · Instagram</span>
+            <div><h3>Estratégias alinhadas ao objetivo e à sessão.</h3><p>Abrir publicação original</p></div>
+          </a>
+          <a class="social-card" href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">
+            <span class="social-tag">Acompanhamento</span>
+            <div><h3>Consultas, avaliação e revisões do plano.</h3><p>Ver o perfil de Laís</p></div>
+          </a>
+        </div>
+        <p class="social-note">As imagens foram recortadas de publicações públicas de @laisgabrielli_vida_saudavel. Abra os posts originais para ver o conteúdo completo; valores e condições podem mudar.</p>
+      </div>
+    </section>
+
+    <section class="section reviews" id="avaliacoes">
+      <div class="section-inner" style="display:contents">
+        <div>
+          <p class="section-kicker">Experiências públicas</p>
+          <h2 class="section-heading">Pesquise, compare e escolha com confiança.</h2>
+          <p class="reviews-copy">As avaliações são de responsabilidade de quem as publicou e podem mudar com o tempo. Consulte os comentários diretamente nas plataformas para conhecer diferentes experiências sobre a Clínica Gabrielli.</p>
+          <div class="review-links">
+            <a class="button" href="https://www.google.com/maps/search/?api=1&query=Clinica+Gabrielli+Rua+Doutor+Timoteo+727+Porto+Alegre" target="_blank" rel="noreferrer">Ver no Google Maps ↗</a>
+            <a class="button" href="https://www.facebook.com/ClinicaGabrielliPortoAlegre/" target="_blank" rel="noreferrer">Ver no Facebook ↗</a>
+          </div>
+          <p class="review-note">Não exibimos nota ou depoimentos sem confirmação da fonte. Abra as avaliações originais para ver o contexto completo.</p>
+        </div>
+        <div class="review-art" role="img" aria-label="Atividade física ao ar livre, imagem ilustrativa"><span>Saúde também é um caminho feito de escolhas possíveis.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="duvidas">
+      <div class="section-inner faq">
+        <div>
+          <p class="section-kicker">Antes de começar</p>
+          <h2 class="section-heading">Dúvidas comuns.</h2>
+          <p class="section-intro">Fale com a equipe para entender qual atendimento faz sentido para você.</p>
+        </div>
+        <div class="faq-list">
+            <details>
+              <summary>O atendimento de nutrição esportiva pode ser online?</summary>
+              <p>O perfil público de Laís Gabrielli informa atendimento em Porto Alegre ou online. Confirme com a equipe a disponibilidade, o formato e os detalhes da consulta.</p>
+            </details>
+          <details>
+            <summary>O que é o Método Gabrielli?</summary>
+            <p>É uma proposta de acompanhamento que integra medicina, nutrição esportiva e preparação física. A equipe avalia cada caso para orientar as estratégias apropriadas.</p>
+          </details>
+          <details>
+            <summary>Preciso praticar esporte para agendar?</summary>
+            <p>Não é necessário ter experiência esportiva para conversar com a clínica. Entre em contato e explique seus objetivos para receber orientação sobre o atendimento adequado.</p>
+          </details>
+          <details>
+            <summary>Como agendo uma consulta?</summary>
+            <p>Envie uma mensagem pelo WhatsApp da clínica. A equipe poderá informar disponibilidade, profissionais e detalhes do atendimento.</p>
+          </details>
+          <details>
+            <summary>Onde fica a clínica?</summary>
+            <p>A Clínica Gabrielli fica na Rua Doutor Timóteo, 727, sala 801, no bairro Moinhos de Vento, em Porto Alegre.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="contact-inner">
+        <div>
+          <p class="section-kicker">Clínica Gabrielli · Porto Alegre</p>
+          <h2 class="section-heading">Vamos conversar sobre o seu próximo passo?</h2>
+          <p class="contact-copy">Entre em contato para conhecer os atendimentos e receber informações diretamente da equipe.</p>
+          <p style="margin-top:28px"><a class="button button-light" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20consulta">Chamar no WhatsApp</a></p>
+        </div>
+        <div class="contact-details">
+          <div class="contact-row"><small>Endereço</small><a href="https://maps.google.com/?q=Rua+Doutor+Timoteo+727+Porto+Alegre" target="_blank" rel="noreferrer">Rua Doutor Timóteo, 727, sala 801<br>Moinhos de Vento · Porto Alegre/RS</a></div>
+          <div class="contact-row"><small>WhatsApp</small><a href="https://wa.me/5551992933508">(51) 99293-3508</a></div>
+          <div class="contact-row"><small>Telefone</small><a href="tel:+555133923820">(51) 3392-3820</a></div>
+          <div class="contact-row"><small>Redes sociais</small><a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram da Laís</a> · <a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" style="border-color:rgba(255,255,255,.7);color:white" aria-hidden="true">G</span>
+        <span class="brand-name">CLÍNICA GABRIELLI<small>corpo e saúde</small></span>
+      </a>
+      <div class="footer-links"><a href="#metodo">Método</a><a href="#nutricao">Nutrição esportiva</a><a href="#avaliacoes">Avaliações</a><a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
+      <span class="copyright">© Clínica Gabrielli</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('.main-nav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Abrir menu' : 'Fechar menu');
+      navigation.classList.toggle('is-open', !isOpen);
+    });
+    navigation.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        navigation.classList.remove('is-open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Abrir menu');
+      }
+    });
+  </script>
+</body>
+</html>

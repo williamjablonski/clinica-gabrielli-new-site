@@ -1,0 +1,62 @@
+[  467625ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  467625ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  467625ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  473345ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://www.instagram.com/laisgabrielli_vida_saudavel/:1
+[  475410ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  475410ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy-paste something here to enable an Instagram feature or "hack" someone's account, it is a scam and will give them access to your Instagram account. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  475411ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  475411ms] [LOG] 
+%c  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  483826ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.instagram.com/accounts/login/?next=%2Flaisgabrielli_vida_saudavel%2F&source=desktop_nav:1
+[  528999ms] [ERROR] ErrorUtils caught an error:
+
+Missing cryptedUid for successful web login
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. {column: 17844, clientTime: 1794974728, extra: Object, guardList: Array(1), hash: d0dysi} @ https://static.cdninstagram.com/rsrc.php/v4/yr/r/gUQZ9U7nxJ2.js:85
+[  529527ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  529527ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  529527ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  531115ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://www.instagram.com/auth_platform/recaptcha/?apc=Q8HeCgRmxbnT-c5zeb1fMZhLSf0ZZTSQ6tVEfh3Wk5lcbsHarq6LpEz_QMt-rNInLxYs5z6NbFohobVKp_jZhphf2gUzdmeOyECVmKe_fEeQIZW18ki5JywOp6cY_hRGx83AaeQdKZDMDBc_WFhzUDUdY54-zlprR0sa8_BhhlAFFaCF4svZGkg4PI9y8bXTuhA3oIgH_rlr8zRiIOyz6sH1Gc-uHFkT7xMmILCbaDZpVI6MJ242_-Ijf-5qljltCYkWIO0Nf2ye33fWt4TmYIPUsZ-aLrAtN1MW4QB4uk9kXUkmNPzjS4NfujlppWtG45b9T_l1he09CIg2nqWEypL3JWP8Ja8Qb6WY1yNKjgxSiZSuynByD5HmV51pTQvgsTG417-TMi5ao-dTexFm04c29h1nOYHXzOivZWtTzaNe2JK1dIhqHxYqYFIIy6ahJatkKCleKDDl6TtP5k6nBYUvyK9nM6fc_5pDMRKvuXrktG09m7lpV8IYsNlJouy3omPpUc2FJ8AajCRYLJw3_S6CQMe99FcRemiH46BNET7LecVgj61U_6K1_caPMWhbhilfw3mpL7gjiWmOisl3l5LFC7j1lNagSCLOLgXMnSIg3gFPxux_tte2Jp-U2uGYF5hxEC43Gixr6GB5u-f83H-zU7lOLcYl9tIiSq2VMcAMwHg8ZscVMH1rOd2uAWUIg1opE91Dq0dlBHGY7Eixkk71b4KUQPorBLuUYN_dnP5nObdxvJi4qsMhOcYtZLbi-iG3oWOKG7rqYkCVp52u6__wOrPFin-XJjMwgLxi-1Bqw_5OWz9JFC1rOBeG96HQkkzQljackwpX5x_Bc4xO9i9clvAiT2YpH1SxZiDvXXVL5IJGB5Fovx0arMCGEYfgVZxYfmH5a0WFXbXh-bv9Zjlw_f0tWQ1umQrL3BagFXdLMN_SxRAjQmBNtPUFrzP3OEufEivzmEpMTg3wluOzc8nPsfwONT5imjkhiUAhyguCA_OulizjSu5j3ADhvd7llTCcOsn7k_MSzsuxZMA8LmLVf2rkBoIDK9P0j5roCZH90WC1SGxCTCDeacYMkSPPRoi7UYRmwZfwlHLVNyt0w0L6J0hZKVyfj27N6Lri1FJNxyMILEUn59owtlkryhxyhCuZlvePq9MfCUsSAgNusPYtKdkCYJdFrMavjoRNvjgZ3yRbn-yfLpXEOzuk8xm-RZ3RNxfqSCqRFdJEiZELsSPJcUXGc1jTZtpxnYdxSJZ5aQuQuxq6wYqf-L9yofgLKRj3KvhLGXkNgwhUmDKaQK7LK5aEsSwN1-LNpIoIVeOfdYGpnsukwFDTHnyjS8sgpMQD1ZuplJRyHKacNm-lgINC7GM3hF_vEBIC2oL59Xn-uIr7a3svxxsChiw3rnWBZhzz8IogdnhFKrbInFWAt-UWw84MZTBYw-S9Mbn-18MlEvbpsG2SHKh4biYzM8szt_mdGb2Lq8uDRGnpVcFabLUu0QsNFGYtEMJtaVcEcIaTsCISWTuaa4lmFWq6axK2oLO0uGy2mrYwmwzFuXWQ3UbwDDscxUrt36AXKHQs6i9H5OjKPd0e4A_UqU3CDWOftXNwGVr1Ery00_SG1yKFHsLPn5Mg66KDywMvS9NbrS6cc0A74fwZNHakjsNAY6h8tnZ8i8z-Q4UdO1OSfp35TUNKnMsd-b_0TlNhIdgoewD15odlyRlQH4nJrPxenXTT_BmXRK_BLKBjnm-p2Vwpta6_vJ6I5pCISOM-Y32osgkXX02b6zY-RHf7oN8c7niLjfl2hsZAC4vJzvJVJQ5-DuqBAaTW4OLnyPNBfisVgRXabKJfQC0qjnGzjnFDU9WZfQNoNiTQhHX8cMtqzjByzDTYVwl8Y9a-hGXYmxpjLGTBrJZZYEWpcb73zsxrIL6ypUUA_0QtfP8dCxS4tzcE9EtgcSnalPJkdXLPbgRZZqxe4Xg6Y1p2qCwqw_PPNGqrcFnXuT-L_CHisD_U9lDhitINrxfLYF_5VQhtIYVgXCgF-FI0Jn0bPxq7ZG4xdhvgQXipuBYSlmjVJreJm4d_fO-drMV3ium_uS_9vvdPxtHDlqw17Y0A2gJKneiB8Say5rUgVmbn52omrL66UbrAljHnhXy1-3z_QcOrUxKHs4o1JwQ7UchGk_604rJcpoacaOPphIexRPSlNk4RmVApf_mjhseACfDIjiRtzg7q-h_WVIXzq3X8vdH2GhEY4S22YeshjpkFJEDw81TwfpWQTnH4J2D-AZ22g5ccVTmR0LWWkwpFwgxpGpcdjCAl-3wrRp-3oayGazkWuLi1C_jHtNPSgz7AgD0Of2TZEJ8IulQd-1-VbsUqCD6Fpb4IsFreddXqJRHUgelU8e9D5DHoMv5Lkmd9_QiWNbnVBKaD58DL7X96tDAqmGCa60QZNVcuIJuefp_okNaTOwJXoF3ohXnXVWXfA7gf52UqjeKmEGLdhI2uDmpyuc68uxfGW6qe_KbJ6sLUyI-kzqtK7of0I0aLghjdya_8QC8Y8m70gqVSCyTgsTkiqYly0OIjEN1qG_4Pp2hKyVUpmQcawRSXztaZU7r00sKVMK0XukbphlRuMc9RPEPgmTrVygMWw8fXjA5PwS9XxBIMltJi5SfCzyiMcB4AILaWhYhtMIpFlKE3vW5XiVX8tgZe0pFvO5ji6Nctc5gQKS7jNmpIw5QXbkaXCVzs5-scdUnMRZ5eF_kYt9SjIeOegnmtwR50S42yyZLU7EuJ7Aam6NVtGm_7QWMO5Ye4er9RkAslrzkgAS-gMrsypq8m0V4MntrNjS1Mx8bdkzu0K-J_otVgvOvvbwBmsiedw0sO9y30qNKOqcezPNFrRCZV95L2p8cWe4rASuy8Ro9PGlO1-k8cufT_0nGxqLCClF1qw0eLAYAlGUX-gec5_6oFopFDLX2-uFYXcKkKMZPjBwZJWzzbW2PVmrCsgAW2qyv9dO1coBl1s-9MwJMbLWoAVPt4ryO30BIH9mtXWkpk5LZUMMihggj2LlhU4PuipfeRSxrv6p4WDlR6e8bZyEyv--58pCjlbK4QxrWLxoiuSKcqDpb47oMRCHgob6Vp4O_MUjBWnEkTofrn-_WramnA4yrGRf-UqN4SZZQfsZ8uznT_fGBuhSlugGehbvFEwa0sLk2alM76ZRbVClEAO6eAnMhCpoSaC28ri6Xx01jtjSZANhOnjxvJRRJj0PSE1v8Lu8Yk6aap0PwjnngdbBloqqeQliwV5NWhqho0_Z-EuxswwC1lNu_VtMwfGoq_o7vQgUaWQXC_WbmPGK53yEDpgbyEFw88rhdABgOH5wVz7KuaCka2HQzIQLV4dUYTsnfGQFIoyVjJViJyOBPB8f_b7LzxEQSpeSt8eXug6Ym3dOtZkfRdUeuUJhqvpC5S5BBg0uFEj3HS7S2txskYZukVdA6C9t8gSblcEesQ2bDxqA0DQmuMEgITqdQV_iM3wVASi8RtiFnQnII%7Capas&device_id=av0j0QAEAAEFaZ5yy_KRAc_zW0n8&use_instrumented_renderer=1:1
+[  531524ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  531524ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  531524ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  531550ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  531550ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy-paste something here to enable an Instagram feature or "hack" someone's account, it is a scam and will give them access to your Instagram account. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  531551ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  531551ms] [LOG] 
+%c  @ https://static.cdninstagram.com/rsrc.php/v4ijWG4/yT/l/en_US/1Qb0ttCHQRl.js:9
+[  532175ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  532175ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  532175ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  532533ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yt/r/xQR0uQqdeFf.js:324
+[  553085ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  553085ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  553085ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  555247ms] [INFO] Banner not shown: beforeinstallpromptevent.preventDefault() called. The page must call beforeinstallpromptevent.prompt() to show the banner. @ https://www.instagram.com/laisgabrielli_vida_saudavel/:1
+[  556892ms] [LOG] 
+%cStop! font-family:helvetica; font-size:20px; font-size:50px; font-weight:bold; color:red; -webkit-text-stroke:1px black; @ https://static.cdninstagram.com/rsrc.php/v4inJL4/y7/l/en_US-j/A4rmYNTajI0oyJFi8PmCxpaFUke8y182E1Qb0ttCHQRl9B5UKPSFTvwgXrVXqb8VEqVDrgbsOCGPL0-4Kbetik89Kxg2_O8_TAIhTTKTsCq4EEF-kFLs1vdXsy_JwV75m8A4BisGxio0FAoC1b-PTwCxrClkOoK_nt31uhYwz1kIBpgbiFGHh9ozlMIYm-B5e_AUidi4hdQRVCC7mQd5hcG1SXlSJ55ghdC2DLGcO-G1cXizpW1VFrQzBsCmZVkkYx2puVxAhdsOjUoL6yleQJlkorevc_.js:339
+[  556893ms] [LOG] 
+%cThis is a browser feature intended for developers. If someone told you to copy-paste something here to enable an Instagram feature or "hack" someone's account, it is a scam and will give them access to your Instagram account. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4inJL4/y7/l/en_US-j/A4rmYNTajI0oyJFi8PmCxpaFUke8y182E1Qb0ttCHQRl9B5UKPSFTvwgXrVXqb8VEqVDrgbsOCGPL0-4Kbetik89Kxg2_O8_TAIhTTKTsCq4EEF-kFLs1vdXsy_JwV75m8A4BisGxio0FAoC1b-PTwCxrClkOoK_nt31uhYwz1kIBpgbiFGHh9ozlMIYm-B5e_AUidi4hdQRVCC7mQd5hcG1SXlSJ55ghdC2DLGcO-G1cXizpW1VFrQzBsCmZVkkYx2puVxAhdsOjUoL6yleQJlkorevc_.js:339
+[  556893ms] [LOG] 
+%cSee https://www.facebook.com/selfxss for more information. font-family:helvetica; font-size:20px;  @ https://static.cdninstagram.com/rsrc.php/v4inJL4/y7/l/en_US-j/A4rmYNTajI0oyJFi8PmCxpaFUke8y182E1Qb0ttCHQRl9B5UKPSFTvwgXrVXqb8VEqVDrgbsOCGPL0-4Kbetik89Kxg2_O8_TAIhTTKTsCq4EEF-kFLs1vdXsy_JwV75m8A4BisGxio0FAoC1b-PTwCxrClkOoK_nt31uhYwz1kIBpgbiFGHh9ozlMIYm-B5e_AUidi4hdQRVCC7mQd5hcG1SXlSJ55ghdC2DLGcO-G1cXizpW1VFrQzBsCmZVkkYx2puVxAhdsOjUoL6yleQJlkorevc_.js:339
+[  556893ms] [LOG] 
+%c  @ https://static.cdninstagram.com/rsrc.php/v4inJL4/y7/l/en_US-j/A4rmYNTajI0oyJFi8PmCxpaFUke8y182E1Qb0ttCHQRl9B5UKPSFTvwgXrVXqb8VEqVDrgbsOCGPL0-4Kbetik89Kxg2_O8_TAIhTTKTsCq4EEF-kFLs1vdXsy_JwV75m8A4BisGxio0FAoC1b-PTwCxrClkOoK_nt31uhYwz1kIBpgbiFGHh9ozlMIYm-B5e_AUidi4hdQRVCC7mQd5hcG1SXlSJ55ghdC2DLGcO-G1cXizpW1VFrQzBsCmZVkkYx2puVxAhdsOjUoL6yleQJlkorevc_.js:339
+[  557682ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  557682ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  557682ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  557952ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  557953ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  557953ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  558215ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  558215ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  558216ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  560198ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'attribution-reporting'. @ :1
+[  560198ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage'. @ :1
+[  560198ms] [WARNING] Error with Permissions-Policy header: Unrecognized feature: 'shared-storage-select-url'. @ :1
+[  560451ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://static.xx.fbcdn.net/rsrc.php/v4/yr/r/gUQZ9U7nxJ2.js:250

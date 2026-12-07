@@ -36,6 +36,7 @@
     .nav-wrap { width: min(1320px, calc(100% - 48px)); min-height: 78px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
     .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: 0 0 auto; }
     .brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 1.5px solid var(--green); border-radius: 50%; color: var(--green); font-family: var(--serif); font-size: 22px; line-height: 1; }
+    .brand-logo { display: block; height: 58px; width: auto; max-width: 220px; object-fit: contain; }
     .brand-name { font-size: 15px; font-weight: 700; letter-spacing: 0; line-height: 1.05; }
     .brand-name small { display: block; margin-top: 4px; color: var(--muted); font-size: 9px; font-weight: 600; letter-spacing: 0; text-transform: uppercase; }
     .main-nav { display: flex; align-items: center; gap: clamp(16px, 2.4vw, 36px); }
@@ -45,7 +46,7 @@
     .nav-cta:hover, .button:hover { background: var(--lime); color: var(--ink); transform: translateY(-2px); }
     .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: transparent; color: var(--ink); font-size: 22px; cursor: pointer; }
 
-    .hero { min-height: min(700px, calc(100svh - 112px)); position: relative; display: flex; align-items: center; overflow: hidden; color: white; background: #254b70 url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=2200&q=85") center 42% / cover no-repeat; }
+    .hero { min-height: min(700px, calc(100svh - 112px)); position: relative; display: flex; align-items: center; overflow: hidden; color: white; background: #254b70 url("lais-gabrielli-hero.png") right 28% / auto 100% no-repeat; }
     .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12, 35, 62, .82), rgba(12, 35, 62, .48) 48%, rgba(12, 35, 62, .08)); }
     .hero-inner { position: relative; width: min(1320px, calc(100% - 48px)); margin: auto; padding: 88px 0 104px; animation: arrive .8s ease-out both; }
     .eyebrow { margin: 0 0 18px; color: var(--lime); font-size: 11px; font-weight: 700; letter-spacing: 0; text-transform: uppercase; }
@@ -76,7 +77,7 @@
     .method-item a { display: inline-block; margin-top: 22px; color: var(--green); font-size: 11px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
     .feature { display: grid; grid-template-columns: 1.06fr .94fr; min-height: 570px; background: var(--pale-blue); }
-    .feature-photo { min-height: 480px; background: #a8c3d6 url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=85") center / cover no-repeat; }
+    .feature-photo { min-height: 480px; background: #a8c3d6 url("gabrielli-preparacao-fisica.jpg") center 38% / cover no-repeat; }
     .feature-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(44px, 7vw, 96px); }
     .feature-copy .section-heading { max-width: 510px; font-size: clamp(42px, 5vw, 66px); }
     .feature-copy > p:not(.section-kicker) { max-width: 430px; margin: 20px 0 28px; color: var(--muted); font-size: 14px; line-height: 1.8; }
@@ -104,11 +105,11 @@
     .social-card { min-height: 264px; position: relative; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; padding: 24px; color: white; text-decoration: none; background: var(--green); }
     .social-card::before { content: ""; position: absolute; inset: 0; opacity: .8; background: linear-gradient(160deg, transparent 10%, rgba(12,35,62,.82)); transition: opacity .25s; }
     .social-card:hover::before { opacity: .55; }
-    .social-card:nth-child(1) { background-image: url("gabrielli-metodo-instagram.png"); background-position: left 10%; background-size: 230% auto; }
-    .social-card:nth-child(2) { background-image: url("gabrielli-treino-nutricao-instagram.png"); background-position: right 8%; background-size: 300% auto; }
-    .social-card:nth-child(3) { background: var(--lime); color: var(--ink); }
-    .social-card:nth-child(3)::before { display: none; }
-    .social-card:nth-child(3) .social-tag { background: var(--green); color: white; }
+    .social-card:nth-child(1) { justify-content: flex-end; background-image: url("gabrielli-metodo-instagram-new.png"); background-position: 50% 0%; background-size: cover; }
+    .social-card:nth-child(1) .social-tag { margin-bottom: 8px; }
+    .social-card:nth-child(2) { background-image: url("gabrielli-treino-nutricao-instagram.jpg"); background-position: 50% 0%; background-size: cover; }
+    .social-card:nth-child(3) { background-image: url("lais-acompanhamento.jpg"); background-position: 50% 20%; background-size: cover; color: white; }
+    .social-card:nth-child(3) .social-tag { background: var(--lime); color: var(--ink); }
     .social-card > * { position: relative; }
     .social-tag { align-self: flex-start; padding: 7px 10px; background: var(--lime); color: var(--ink); font-size: 9px; font-weight: 700; text-transform: uppercase; }
     .social-card h3 { max-width: 280px; margin: 0 0 12px; font-family: var(--serif); font-size: 30px; font-weight: 400; line-height: 1; }
@@ -124,7 +125,7 @@
     .review-links .button { border-color: var(--ink); background: var(--ink); }
     .review-links .button:hover { border-color: var(--white); background: var(--white); }
     .review-note { margin: 16px 0 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
-    .review-art { min-height: 300px; position: relative; display: grid; place-items: center; overflow: hidden; background: var(--green) url("https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1100&q=85") center / cover; }
+    .review-art { min-height: 300px; position: relative; display: grid; place-items: center; overflow: hidden; background: var(--green) url("gabrielli-review-beach.jpg") 50% 32% / cover no-repeat; }
     .review-art::before { content: ""; position: absolute; inset: 0; background: rgba(12, 35, 62, .42); }
     .review-art span { position: relative; max-width: 340px; padding: 28px; color: white; font-family: var(--serif); font-size: 40px; line-height: 1.02; text-align: center; }
 
@@ -186,8 +187,9 @@
       .announcement { font-size: 10px; }
       .nav-wrap { gap: 10px; }
       .brand-name { font-size: 13px; }
+      .brand-logo { height: 48px; max-width: 190px; }
       .nav-cta { min-height: 40px; font-size: 10px; }
-      .hero { min-height: 660px; min-height: min(760px, calc(100svh - 100px)); background-position: 58% center; }
+      .hero { min-height: 660px; min-height: min(760px, calc(100svh - 100px)); background-position: 58% center; background-size: auto 100%; }
       .hero::before { background: linear-gradient(90deg, rgba(12, 35, 62, .82), rgba(12, 35, 62, .46)), linear-gradient(0deg, rgba(12, 35, 62, .38), transparent 70%); }
       .hero-inner { width: calc(100% - 40px); padding: 76px 0 100px; }
       .hero h1 { max-width: 540px; font-size: clamp(54px, 15vw, 76px); }
@@ -225,9 +227,8 @@
   <div class="announcement">Seu próximo passo começa com um plano feito para você. <a href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20quero%20agendar%20uma%20consulta">Agende uma conversa</a></div>
   <header class="site-header">
     <div class="nav-wrap">
-      <a class="brand" href="#inicio" aria-label="Clínica Gabrielli, início">
-        <span class="brand-mark" aria-hidden="true">G</span>
-        <span class="brand-name">CLÍNICA GABRIELLI<small>corpo e saúde</small></span>
+      <a class="brand" href="#inicio" aria-label="Gabrielli, Clínica de Preparação Esportiva, início">
+        <img class="brand-logo" src="gabrielli-logo-preparatoria.png" alt="Gabrielli - Clínica de Preparação Esportiva">
       </a>
       <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Navegação principal">
@@ -441,7 +442,7 @@
           <div class="contact-row"><small>Endereço</small><a href="https://maps.google.com/?q=Rua+Doutor+Timoteo+727+Porto+Alegre" target="_blank" rel="noreferrer">Rua Doutor Timóteo, 727, sala 801<br>Moinhos de Vento · Porto Alegre/RS</a></div>
           <div class="contact-row"><small>WhatsApp</small><a href="https://wa.me/5551992933508">(51) 99293-3508</a></div>
           <div class="contact-row"><small>Telefone</small><a href="tel:+555133923820">(51) 3392-3820</a></div>
-          <div class="contact-row"><small>Redes sociais</small><a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram da Laís</a> · <a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
+          <div class="contact-row"><small>Redes sociais</small><a href="https://www.instagram.com/clinicagabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram da Clínica</a> · <a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram da Laís</a> · <a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
         </div>
       </div>
     </section>
@@ -453,7 +454,7 @@
         <span class="brand-mark" style="border-color:rgba(255,255,255,.7);color:white" aria-hidden="true">G</span>
         <span class="brand-name">CLÍNICA GABRIELLI<small>corpo e saúde</small></span>
       </a>
-      <div class="footer-links"><a href="#metodo">Método</a><a href="#nutricao">Nutrição esportiva</a><a href="#avaliacoes">Avaliações</a><a href="https://www.instagram.com/laisgabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
+      <div class="footer-links"><a href="#metodo">Método</a><a href="#nutricao">Nutrição esportiva</a><a href="#avaliacoes">Avaliações</a><a href="https://www.instagram.com/clinicagabrielli_vida_saudavel/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.facebook.com/ClinicaGabrielli/" target="_blank" rel="noreferrer">Facebook</a></div>
       <span class="copyright">© Clínica Gabrielli</span>
     </div>
   </footer>

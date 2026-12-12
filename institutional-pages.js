@@ -120,7 +120,7 @@ const pages = {
       title: "Como entrar em contato",
       paragraphs: ["A equipe pode orientar sobre os atendimentos disponíveis e ajudar a encontrar o canal mais adequado para sua solicitação."],
       actions: [
-        { label: "Chamar no WhatsApp", href: "https://wa.me/5551992933508?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" },
+        { label: "Chamar no WhatsApp", href: "https://wa.me/555199175288?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta" },
         { label: "Ver endereço e contatos", href: "../contato/" }
       ]
     }],
@@ -134,10 +134,10 @@ const pages = {
       title: "Clínica Gabrielli",
       paragraphs: [
         "Rua Doutor Timóteo, 727, sala 801 — Moinhos de Vento, Porto Alegre/RS.",
-        "WhatsApp: (51) 99293-3508 · Telefone: (51) 3392-3820."
+        "WhatsApp/Telefone: +55 51 99917-5288."
       ],
       actions: [
-        { label: "Chamar no WhatsApp", href: "https://wa.me/5551992933508" },
+        { label: "Chamar no WhatsApp", href: "https://wa.me/555199175288" },
         { label: "Abrir no Google Maps", href: "https://maps.google.com/?q=Rua+Doutor+Timoteo+727+Porto+Alegre" }
       ]
     }],
@@ -181,7 +181,7 @@ if (page) {
   ];
   document.title = `${page.title} | Clínica Gabrielli`;
   document.querySelector("#page-app").innerHTML = `
-    <div class="page-announcement">Atendimento em Porto Alegre e online <a href="https://wa.me/5551992933508">Fale com a equipe ↗</a></div>
+    <div class="page-announcement">Atendimento em Porto Alegre e online <a href="https://wa.me/555199175288">Fale com a equipe ↗</a></div>
     <header class="page-header">
       <a class="page-brand" href="../index.html" aria-label="Clínica Gabrielli, página inicial"><img src="../gabrielli-logo-preparatoria.png" alt="Gabrielli — Clínica de Preparação Esportiva"></a>
       <nav class="page-nav" aria-label="Navegação principal">${nav.map(([href, label]) => `<a href="../${href}">${label}</a>`).join("")}</nav>
@@ -199,7 +199,7 @@ if (page) {
         <aside class="page-sidebar">
           <h2>Converse com a equipe</h2>
           <p>Consulte disponibilidade e receba informações sobre os atendimentos.</p>
-          <a class="page-button" href="https://wa.me/5551992933508?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Cl%C3%ADnica%20Gabrielli">Falar no WhatsApp</a>
+          <a class="page-button" href="https://wa.me/555199175288?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Cl%C3%ADnica%20Gabrielli">Falar no WhatsApp</a>
         </aside>
       </div>
       <section aria-labelledby="related-title">
